@@ -1,0 +1,7 @@
+##podman-compose -f docker-compose.yml build
+#for svc in $(podman-compose -f docker-compose-with-build.yml config --services); do
+for svc in $(podman-compose -f docker-compose-with-build.yml images |awk '{print $3}'); do
+  image=$(podman-compose -f docker-compose-with-build.yml config | grep "image:" | grep "$svc" | awk '{print $2}')
+  podman push "$image"
+done
+

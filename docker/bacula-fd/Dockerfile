@@ -1,4 +1,4 @@
-FROM eftechcombr/bacula:15.0.2-base
+FROM jpbecas/bacula:15.0.2-base
 
 RUN apt-get -y install bacula-common bacula-client
 

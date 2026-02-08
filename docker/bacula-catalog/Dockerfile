@@ -1,4 +1,4 @@
-FROM eftechcombr/bacula:15.0.2-base AS base
+FROM jpbecas/bacula:15.0.2-base AS base
 
 RUN apt-get -y install bacula-postgresql
 

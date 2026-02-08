@@ -1,4 +1,4 @@
-FROM eftechcombr/bacula:15.0.2-director
+FROM jpbecas/bacula:15.0.2-director
 
 RUN curl https://www.bacula.org/downloads/baculum/baculum.pub | apt-key add -
 
